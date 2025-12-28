@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* Arka plandaki renkli gölgeli daireler */
+.blob {
+    position: fixed;
+    width: 500px;
+    height: 500px;
+    filter: blur(80px);
+    z-index: -1;
+    border-radius: 50%;
+    opacity: 0.5;
+}
+.blob-1 { top: -10%; left: -10%; background: #ff9a9e; } /* Pembe tonu */
+.blob-2 { bottom: -10%; right: -5%; background: #a18cd1; } /* Mor tonu */
+.blob-3 { top: 20%; right: -10%; background: #fad0c4; } /* Şeftali tonu */
+
+/* Beyaz Gölgeli Kart Yapısı */
+.glass-container {
+    background: rgba(255, 255, 255, 0.9); /* Hafif şeffaf beyaz */
+    max-width: 800px;
+    margin: 100px 20px;
+    padding: 60px;
+    border-radius: 24px; /* Köşeleri yuvarladık */
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1); /* Yumuşak gölge */
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    z-index: 1;
+}
+
+.sticky-header {
+    width: 100%;
+    padding: 20px 10%;
+    display: flex;
+    justify-content: space-between;
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(5px);
+    position: fixed;
+    top: 0;
+    z-index: 100;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: #2d3436;
+}
+
+.event-info {
+    margin-bottom: 30px;
+    padding: 15px;
+    border-left: 5px solid #a18cd1; /* Renkli kenarlık */
+    background: #f9f9f9;
+}
+
+.content p {
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+    color: #636e72;
+}
+
+.register-button {
+    display: inline-block;
+    padding: 15px 40px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); /* Geçişli buton */
+    color: white;
+    text-decoration: none;
+    border-radius: 12px;
+    font-weight: bold;
+    box-shadow: 0 10px 20px rgba(118, 75, 162, 0.3);
+    transition: transform 0.2s;
+}
+
+.register-button:hover {
+    transform: translateY(-3px);
+}
